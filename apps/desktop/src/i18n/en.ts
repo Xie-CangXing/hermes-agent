@@ -1606,6 +1606,7 @@ export const en: Translations = {
         'Hermes is not installed on the remote host. Install it there (curl -fsSL https://hermes-agent.nousresearch.com/install.sh | sh) or set the Hermes path.',
       sshErrPlatform:
         'Unsupported remote platform. Hermes Desktop SSH mode supports Linux, macOS, and Windows remote hosts.',
+      sshRetryPaused: (seconds: number) => `Retry paused for ${seconds} s.`,
       sshErrTimeout: 'SSH connection timed out. The host may be unreachable or asleep.',
       sshErrUpdateRequired: 'Update Hermes on the remote host before connecting with Desktop SSH.',
       sshErrInteractiveAuth:
@@ -3918,6 +3919,9 @@ export const en: Translations = {
       goalDoneTurns: turns => `${turns} turn${turns === 1 ? '' : 's'}`,
       goalTurn: turn => `Turn ${turn}`,
       goalActions: 'Goal actions',
+      copyGoal: 'Copy goal',
+      editGoal: 'Edit goal',
+      stopGoal: 'Stop goal',
       viewDetails: 'View details',
       addCriterion: 'Add criterion',
       addCriterionDialogTitle: 'Add criterion',
@@ -4809,6 +4813,7 @@ export const en: Translations = {
     zoneMenuLabel: title => `Zone options for ${title}`,
     lastTabKeptTitle: 'Last tab stays',
     resizePanes: 'Resize panes',
+    closePane: 'Close pane and keep tabs',
     lastTabKeptBody: 'This zone needs at least one visible tab. Show another tab first, or collapse the whole sidebar.',
     toggleStripTab: title => `Toggle ${title} tab`,
     minimize: 'Minimize',
